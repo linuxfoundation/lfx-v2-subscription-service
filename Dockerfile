@@ -31,7 +31,7 @@ RUN go build -o /go/bin/lfx-v2-subscription-service -trimpath -ldflags="-w -s" g
 FROM cgr.dev/chainguard/static:latest
 
 # Implicit with base image; setting explicitly for linters.
-USER nonroot
+USER 65532
 
 COPY --from=builder /go/bin/lfx-v2-subscription-service /cmd/lfx-v2-subscription-service
 
