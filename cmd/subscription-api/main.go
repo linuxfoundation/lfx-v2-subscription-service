@@ -67,7 +67,7 @@ func main() {
 		"version", version,
 		"buildTime", buildTime,
 		"gitCommit", gitCommit,
-		"host", cfg.Host,
+		"bind_host", cfg.Host,
 		"port", cfg.Port,
 	)
 
